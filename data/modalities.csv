@@ -1,0 +1,144 @@
+id,name_en,class,subclass
+text,Text,perceptual,language_audiovisual
+image,Image,perceptual,language_audiovisual
+video,Video,perceptual,language_audiovisual
+speech,Speech,perceptual,language_audiovisual
+audio,General audio,perceptual,language_audiovisual
+music,Music audio,perceptual,language_audiovisual
+bioacoustics,Bioacoustics,perceptual,language_audiovisual
+spatial_audio,Spatial audio,perceptual,language_audiovisual
+conversation,Conversation and meeting records,perceptual,language_audiovisual
+tactile_image,Vision-based tactile image,perceptual,touch_smell_taste
+vibrotactile,Vibrotactile and pressure touch,perceptual,touch_smell_taste
+enose,Electronic nose,perceptual,touch_smell_taste
+odor_molecule,Molecule-to-odor,perceptual,touch_smell_taste
+etongue,Electronic tongue,perceptual,touch_smell_taste
+pose_motion,Human pose and motion,perceptual,body_expression
+face_gesture,Face and gesture animation,perceptual,body_expression
+sign_language,Sign language,perceptual,body_expression
+gaze,Eye tracking and gaze,perceptual,body_expression
+handwriting,Online handwriting,perceptual,body_expression
+depth,Depth map,instrumental,imaging
+rgbd,RGB-D sequence,instrumental,imaging
+thermal,Thermal infrared,instrumental,imaging
+hyperspectral,Hyperspectral,instrumental,imaging
+multispectral,Multispectral remote sensing,instrumental,imaging
+sar,Synthetic aperture radar,instrumental,imaging
+event,Event camera,instrumental,imaging
+microscopy,Optical microscopy,instrumental,imaging
+electron_microscopy,Electron microscopy,instrumental,imaging
+astro_image,Astronomical image,instrumental,imaging
+point_cloud,Point cloud,instrumental,3d_spatial
+lidar,LiDAR,instrumental,3d_spatial
+scene3d,3D scene,instrumental,3d_spatial
+nerf_3dgs,NeRF and 3DGS,instrumental,3d_spatial
+dem,Digital elevation model,instrumental,3d_spatial
+xray,X-ray,instrumental,medical_imaging
+ct,CT,instrumental,medical_imaging
+mri,MRI,instrumental,medical_imaging
+pet,PET,instrumental,medical_imaging
+ultrasound,Ultrasound,instrumental,medical_imaging
+pathology,Whole-slide pathology,instrumental,medical_imaging
+oct,OCT,instrumental,medical_imaging
+fundus_derm,Fundus and dermoscopy,instrumental,medical_imaging
+surgical_video,Endoscopy and surgical video,instrumental,medical_imaging
+ecg,ECG,instrumental,physio_neural
+eeg,EEG,instrumental,physio_neural
+meg,MEG,instrumental,physio_neural
+invasive_neural,Invasive neural recording and calcium imaging,instrumental,physio_neural
+fmri,fMRI,instrumental,physio_neural
+fnirs,fNIRS,instrumental,physio_neural
+emg,EMG,instrumental,physio_neural
+ppg_wearable,PPG and wearable signals,instrumental,physio_neural
+other_physio,"Other physiological signals (EOG, EDA, respiration)",instrumental,physio_neural
+psg,Polysomnography,instrumental,physio_neural
+cgm,Continuous glucose,instrumental,physio_neural
+heart_lung_sound,Heart and lung sounds,instrumental,physio_neural
+mmwave,mmWave radar,instrumental,radar_radio_acoustic
+weather_radar,Weather radar,instrumental,radar_radio_acoustic
+gpr,Ground-penetrating radar,instrumental,radar_radio_acoustic
+sonar,Sonar,instrumental,radar_radio_acoustic
+ultrasonic_ndt,Ultrasonic testing,instrumental,radar_radio_acoustic
+acoustic_emission,Acoustic emission,instrumental,radar_radio_acoustic
+vibration,Vibration,instrumental,radar_radio_acoustic
+wifi_csi,WiFi CSI,instrumental,radar_radio_acoustic
+rf_iq,RF IQ samples,instrumental,radar_radio_acoustic
+rfid,RFID and NFC,instrumental,radar_radio_acoustic
+indoor_positioning,Indoor positioning,instrumental,radar_radio_acoustic
+gnss_track,GNSS track,instrumental,radar_radio_acoustic
+gnss_raw,GNSS raw observations,instrumental,radar_radio_acoustic
+imu,IMU,instrumental,motion_force_state
+force_torque,Force and torque,instrumental,motion_force_state
+pressure_mat,Pressure mat,instrumental,motion_force_state
+strain_shm,Strain and structural health,instrumental,motion_force_state
+mocap,Motion capture,instrumental,motion_force_state
+robot_state_action,Robot state and action,instrumental,motion_force_state
+drone_log,Drone flight log,instrumental,motion_force_state
+power_waveform,Power waveform,instrumental,motion_force_state
+pmu,Synchrophasor,instrumental,motion_force_state
+smart_meter,Smart meter,instrumental,motion_force_state
+battery,Battery cycling,instrumental,motion_force_state
+gas_chemical,Gas and chemical sensing,instrumental,motion_force_state
+environmental,Environmental sensing,instrumental,motion_force_state
+time_series,General time series,instrumental,motion_force_state
+quantum_magnetic,Quantum and magnetic sensing,instrumental,motion_force_state
+seismogram,Seismogram,instrumental,scientific_observation
+reflection_seismic,Reflection seismic,instrumental,scientific_observation
+climate_grid,Gridded climate and ocean,instrumental,scientific_observation
+grib,GRIB fields,instrumental,scientific_observation
+station_obs,Station observations,instrumental,scientific_observation
+ocean_profile,Ocean profiles,instrumental,scientific_observation
+light_curve,Light curve,instrumental,scientific_observation
+astro_spectrum,Astronomical spectrum,instrumental,scientific_observation
+radio_vis,Radio visibilities,instrumental,scientific_observation
+particle_events,Particle physics events,instrumental,scientific_observation
+gw_strain,Gravitational-wave strain,instrumental,scientific_observation
+spectroscopy,"Spectroscopy (UV, Raman, IR)",instrumental,scientific_observation
+mass_spec,Mass spectrometry,instrumental,scientific_observation
+nmr,NMR spectrum,instrumental,scientific_observation
+xrd,X-ray diffraction,instrumental,scientific_observation
+flow_cytometry,Flow cytometry,instrumental,scientific_observation
+reads_variants,Sequencing reads and variants,instrumental,scientific_observation
+single_cell,Single-cell transcriptomics,instrumental,scientific_observation
+svg,SVG,symbolic,graphics_programs
+sketch,Sketch and strokes,symbolic,graphics_programs
+tikz,TikZ and figure code,symbolic,graphics_programs
+chart,Chart with data,symbolic,graphics_programs
+layout_slides,"Layout, slides and office files",symbolic,graphics_programs
+cad,CAD and BIM,symbolic,graphics_programs
+mesh,3D mesh,symbolic,graphics_programs
+font,Font and glyph,symbolic,graphics_programs
+geometry_diagram,Geometry diagram,symbolic,graphics_programs
+gui_web,Web page and GUI,symbolic,graphics_programs
+symbolic_music,Score and MIDI,symbolic,graphics_programs
+vector_gis,Vector geodata and maps,symbolic,graphics_programs
+document,Document,symbolic,documents_tables_code
+table,Table,symbolic,documents_tables_code
+database,Relational database,symbolic,documents_tables_code
+graph,Graph,symbolic,documents_tables_code
+knowledge_graph,Knowledge graph,symbolic,documents_tables_code
+formula,Formula,symbolic,documents_tables_code
+code,Code and configuration,symbolic,documents_tables_code
+clinical_text,Clinical text,symbolic,documents_tables_code
+ehr,Electronic health record,symbolic,documents_tables_code
+dicom_sr,DICOM structured report,symbolic,documents_tables_code
+questionnaire,Questionnaire,symbolic,documents_tables_code
+social_network,Social network,symbolic,documents_tables_code
+molecule,Molecule,symbolic,scientific_notation
+reaction,Chemical reaction,symbolic,scientific_notation
+protein,Protein,symbolic,scientific_notation
+genome,DNA and RNA sequence,symbolic,scientific_notation
+crystal,Crystal structure,symbolic,scientific_notation
+simulation_field,Simulation field,symbolic,scientific_notation
+logs,System logs,symbolic,machine_records
+transactions,Transactions,symbolic,machine_records
+clickstream,Clickstream,symbolic,machine_records
+can_bus,CAN bus,symbolic,machine_records
+obd,Vehicle OBD,symbolic,machine_records
+scada,Industrial control series,symbolic,machine_records
+pcap,Packet capture,symbolic,machine_records
+tsdb,Time-series database export,symbolic,machine_records
+ais,AIS messages,symbolic,machine_records
+adsb,ADS-B tracks,symbolic,machine_records
+gui_action,GUI action trace,symbolic,machine_records
+actuation,Actuation output,symbolic,machine_records

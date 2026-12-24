@@ -1,0 +1,7 @@
+name,title,date,paper,venue,code,project,organized_by
+Native models,Toward Native Multimodal Modeling: A Roadmap,2026-05,https://arxiv.org/abs/2605.25343,EMNLP,https://github.com/NMM-Roadmap/Awesome-NMM-List,https://nmm-roadmap.github.io/,stage of fusion
+Audio-visual models,Audio-Visual Intelligence in Large Foundation Models,2026-05,https://arxiv.org/abs/2605.04045,,https://github.com/JavisVerse/Awesome-AVI,https://javisverse.github.io/,audio-visual tasks
+Representation alignment,Representation Potentials of Foundation Models for Multimodal Alignment: A Survey,2025-10,https://arxiv.org/abs/2510.05184,EMNLP 2025,https://github.com/Jianglin954/Representation-Alignment-Survey,,type of evidence
+Unified models,"Unified Multimodal Understanding and Generation Models: Advances, Challenges, and Opportunities",2025-05,https://arxiv.org/abs/2505.02567,,https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models,,generation paradigm
+Omni-MLLMs,From Specific-MLLMs to Omni-MLLMs: A Survey on MLLMs Aligned with Multi-modalities,2024-12,https://arxiv.org/abs/2412.11694,ACL Findings 2025,https://github.com/threegold116/Awesome-Omni-MLLMs,,model components
+Generalist models,"Generalist Multimodal AI: A Review of Architectures, Challenges and Opportunities",2024-06,https://arxiv.org/abs/2406.05496,,,,architecture properties

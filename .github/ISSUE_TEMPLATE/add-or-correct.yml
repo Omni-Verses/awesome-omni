@@ -1,0 +1,24 @@
+name: Add or correct a work
+description: Suggest a model, agent, benchmark or dataset, or report an error
+title: "[Work] "
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper link
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Official code or project page
+  - type: input
+    id: modalities
+    attributes:
+      label: Input and output modalities with reported results
+      placeholder: "text, image, touch -> text"
+  - type: textarea
+    id: notes
+    attributes:
+      label: What should be added or changed?
+      description: For a correction, name the table or figure of the paper that supports it.
