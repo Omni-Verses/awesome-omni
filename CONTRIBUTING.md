@@ -35,3 +35,7 @@ Text between `<!-- BEGIN ... -->` and `<!-- END ... -->` in the README is genera
 ## Add a benchmark, dataset or survey
 
 Add a line to `data/benchmarks.csv`, `data/datasets.csv` or `data/surveys.csv` and run the same script.
+
+## License of contributions
+
+By contributing, you agree that code is released under the [MIT License](LICENSE) and entries under [CC BY 4.0](LICENSE-DATA).

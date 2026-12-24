@@ -41,6 +41,7 @@ This is the companion list of the survey *What Makes a Model Omni? A Modality-Ce
 - [Toolkits](#toolkits)
 - [Contributing](#contributing)
 - [Citation](#citation)
+- [License](#license)
 
 ## How to read the tables
 
@@ -847,4 +848,6 @@ The modality labels were assigned from the papers with the help of language mode
 }
 ```
 
-Sources and licenses of the images: [IMAGE_CREDITS.md](IMAGE_CREDITS.md).
+## License
+
+The code is released under the [MIT License](LICENSE). The list and the data files are released under [CC BY 4.0](LICENSE-DATA). Images are not covered by either; their sources and licenses are in [IMAGE_CREDITS.md](IMAGE_CREDITS.md).
