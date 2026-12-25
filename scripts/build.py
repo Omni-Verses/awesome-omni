@@ -51,7 +51,24 @@ def io(r):
     return t + (('<br>' if t else '') + f'<sub>shown only, {shown}</sub>' if c else '')
 def links(r): return ' · '.join(x for x in (f"[Code]({r['code']})" if r['code'] else '', f"[Page]({r['project']})" if r['project'] else '') if x)
 def table(head, rows): return '\n'.join(['| ' + ' | '.join(head) + ' |', '|' + '|'.join([':--'] * len(head)) + '|'] + ['| ' + ' | '.join(r) + ' |' for r in rows])
-work = lambda r, live=False: f"**{esc(r['name'])}**{' ⚡' if live and r['real_time'] else ''}<br>[{esc(r['title'])}]({r['paper']})"
+def find(name, title):
+    """Span of the name in the title, ignoring case, spaces and punctuation; whole words only."""
+    at = [i for i, c in enumerate(title) if c.isalnum()]; t = ''.join(title[i].lower() for i in at); n = ''.join(c for c in name.lower() if c.isalnum()); k = t.find(n) if n else -1
+    while k >= 0:
+        a, b = at[k], at[k + len(n) - 1] + 1
+        if not (a and title[a - 1].isalnum()) and not (b < len(title) and title[b].isalnum()): return a, b
+        k = t.find(n, k + 1)
+def heading(name, title):
+    """The title with the name in bold. The name is written separately only if the title does not contain it."""
+    core, _, note = name.partition(' ('); words = lambda s: set(re.findall(r'\w+', s.lower())); head = title.split(':')[0]
+    span = find(core, title) or find(core + 's', title) or (find(head, title) if ':' in title and find(head, core) and find(head, core)[0] == 0 else None)
+    if span:
+        a, b = span; b += core.endswith('+') and title[b:b + 1] == '+'
+        return '', f'{esc(title[:a])}**{esc(title[a:b])}**{esc(title[b:])}'
+    return f"**{esc(core if note and words(note) <= words(title) else name)}**<br>", esc(title)
+def work(r, live=False):
+    name, title = heading(r['name'], r['title'])
+    return f"{name}[{title}]({r['paper']})" + ('<br><sub>⚡ real-time response</sub>' if live and r['real_time'] else '')
 def models(sec, grp):
     rs = [r for r in MODELS if (r['section'], r['group']) == (sec, grp)]
     how = sec not in ('extended', 'agentic')          # there the heading already says it
